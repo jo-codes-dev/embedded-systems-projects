@@ -8,7 +8,8 @@ A structured collection of bare-metal microcontroller drivers and embedded firmw
 
 | # | Project | Target MCU | Key Peripherals & Protocols | Directory |
 | :- | :--- | :--- | :--- | :--- |
-| 01 | **Dual-Mode Bluetooth & Manual Bulb Control** | NXP LPC2129 *(Simulated on LPC2138)* | UART0 (HC-05 / Serial Terminal), Active-LOW GPIO, Timer0 Switch Debouncing | [`lpc2129-bluetooth-bulb-control`](./lpc2129-bluetooth-bulb-control) |
+| 01 | **Dual-Mode Bluetooth & Manual Bulb Control** | NXP LPC2129 *(Simulated on LPC2138)* | UART0 (HC-05 / Serial Terminal), GPIO, Timer0 Switch Debouncing | [`arm7-lpc21xx-bluetooth-bulb-control`](./arm7-lpc21xx-bluetooth-bulb-control) |
+| 02 | **Real-Time Temperature Monitoring & Alert System** | NXP LPC2129 *(Simulated on LPC2138)* | 10-Bit ADC (`AD0.2` / MCP9700), UART0 Telemetry, GPIO LEDs & Buzzer, Timer0 | [`arm7-lpc2129-temperature-alert-system`](./arm7-lpc2129-temperature-alert-system) |
 
 ---
 
@@ -17,14 +18,18 @@ A structured collection of bare-metal microcontroller drivers and embedded firmw
 ```text
 embedded-systems-projects/
 ├── README.md
-├── .gitignore
-└── lpc2129-bluetooth-bulb-control/
-    ├── inc/
-    │   └── header_bt.h
-    ├── src/
-    │   ├── main.c
-    │   ├── drivers.c
-    │   └── room_driver.c
-    ├── hardware/
-    │   └── schematic.png
+├── LICENSE
+├── arm7-lpc2129-temperature-alert-system/
+│   ├── header_tp.h
+│   ├── main.c
+│   ├── adc_driver.c
+│   ├── uart_driver.c
+│   ├── schematic.png
+│   └── README.md
+└── arm7-lpc21xx-bluetooth-bulb-control/
+    ├── header_bt.h
+    ├── main.c
+    ├── drivers.c
+    ├── room_driver.c
+    ├── schematic.png
     └── README.md
