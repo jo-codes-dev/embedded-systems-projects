@@ -1,0 +1,9 @@
+--cpu ARM7TDMI
+".\objects\startup.o"
+".\objects\uart_driver.o"
+".\objects\adc_driver.o"
+".\objects\main_lde.o"
+--strict --scatter ".\Objects\LDR.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list ".\Listings\LDR.map" -o .\Objects\LDR.axf
