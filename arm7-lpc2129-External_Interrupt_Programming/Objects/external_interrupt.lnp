@@ -1,0 +1,11 @@
+--cpu ARM7TDMI
+".\objects\startup.o"
+".\objects\uart_driver.o"
+".\objects\delay.o"
+".\objects\eint0_driver.o"
+".\objects\main5.o"
+".\objects\adc_driver.o"
+--strict --scatter ".\Objects\external_interrupt.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list ".\Listings\external_interrupt.map" -o .\Objects\external_interrupt.axf
