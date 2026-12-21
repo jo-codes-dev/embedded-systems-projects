@@ -1,4 +1,4 @@
-//Emergency Alert System Using EINT1
+//Binary Pattern Display Using EINT1 
 #include"header.h"
 
 volatile unsigned int flag=0,count=0;;
